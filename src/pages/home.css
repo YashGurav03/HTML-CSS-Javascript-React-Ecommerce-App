@@ -1,0 +1,21 @@
+.home {
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+}
+
+.search {
+  display: block;
+  margin: 20px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 5px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
